@@ -21,6 +21,11 @@ scaffolding. These providers must not be advertised as supported until the
 pinned upstream revision actually drives them and they satisfy the
 definition of done in this document (EPIC1 D3).
 
+Kubernetes-hosted candidates (Agent Substrate and Kubernetes agent-sandbox)
+were assessed against this guide in
+[research/agent-substrate-and-agent-sandbox.md](research/agent-substrate-and-agent-sandbox.md).
+Both are blocked on upstream runtime support.
+
 ## What the operator is (and is not)
 
 The operator is an **installer and lifecycle manager for unmodified
