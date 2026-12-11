@@ -82,6 +82,11 @@ provider, but do not build operator code for it.
 If the provider cannot attach and query ownership metadata, it is not safe
 for managed multi-tenant cleanup without a separate durable ownership index.
 
+**Research:** for filled-in capability matrices, ownership assessments, and
+verdicts for Kubernetes-native candidates (Agent Substrate and Kubernetes
+agent-sandbox), see
+[research/agent-substrate-and-agent-sandbox.md](research/agent-substrate-and-agent-sandbox.md).
+
 ## Ownership contract
 
 Unmodified upstream labels every sandbox it creates with:
